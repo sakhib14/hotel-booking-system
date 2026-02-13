@@ -1,0 +1,144 @@
+═══════════════════════════════════════════════════════════════
+   🏨 HOTEL MANAGEMENT SYSTEM - FLUTTER
+   Installation Guide
+═══════════════════════════════════════════════════════════════
+
+📋 PREREQUISITES
+────────────────
+✓ Flutter SDK 3.0 or higher
+✓ Dart SDK (comes with Flutter)
+✓ Android Studio or VS Code
+✓ Git (optional)
+
+📥 INSTALLATION STEPS
+─────────────────────
+1️⃣  Install Flutter (if not already installed)
+   • Visit: https://flutter.dev/docs/get-started/install
+   • Download for your OS (Windows/Mac/Linux)
+   • Add to PATH
+   • Verify: flutter doctor
+
+2️⃣  Extract Project Files
+   • Unzip the hotel_management_flutter folder
+   • Place it anywhere on your computer
+
+3️⃣  Open in IDE
+   VS Code:
+   • Open the hotel_management_flutter folder
+   • Install Flutter & Dart extensions
+
+   Android Studio:
+   • File → Open → Select hotel_management_flutter
+   • Install Flutter & Dart plugins if prompted
+
+4️⃣  Install Dependencies
+   Open terminal in project folder and run:
+   $ flutter pub get
+
+5️⃣  Run the App
+   $ flutter run
+
+   Or use IDE's run button (▶️)
+
+🎯 QUICK COMMANDS
+─────────────────
+• Install dependencies:  flutter pub get
+• Run app:              flutter run
+• Clean build:          flutter clean
+• Check setup:          flutter doctor
+• List devices:         flutter devices
+
+📱 PLATFORM SPECIFIC
+────────────────────
+Android:
+$ flutter run -d android
+
+iOS (Mac only):
+$ flutter run -d ios
+
+Web:
+$ flutter run -d chrome
+
+Windows:
+$ flutter run -d windows
+
+macOS:
+$ flutter run -d macos
+
+Linux:
+$ flutter run -d linux
+
+🐛 TROUBLESHOOTING
+──────────────────
+Problem: Package errors
+Solution: 
+$ flutter clean
+$ flutter pub get
+
+Problem: Build errors
+Solution:
+$ flutter doctor
+Fix any issues shown, then:
+$ flutter clean
+$ flutter pub get
+$ flutter run
+
+Problem: No devices found
+Solution:
+• Android: Start emulator in Android Studio
+• iOS: Open Simulator on Mac
+• Web: Ensure Chrome is installed
+
+📚 DOCUMENTATION
+────────────────
+• README.md - Full documentation
+• QUICKSTART.md - 5-minute setup guide
+• FEATURES.md - Feature showcase
+
+🎨 WHAT'S INCLUDED
+──────────────────
+✓ 6 Beautiful screens
+✓ SQLite database
+✓ Material Design 3 UI
+✓ Complete CRUD operations
+✓ Dashboard with analytics
+✓ Guest management
+✓ Room management
+✓ Reservations system
+✓ Check-in/out system
+✓ Reports & analytics
+
+🚀 FIRST LAUNCH
+───────────────
+When you run the app:
+1. Database auto-created
+2. 7 sample rooms added
+3. Dashboard shows stats
+4. Ready to add guests!
+
+💡 TIPS
+───────
+• Hot Reload: Press 'r' while running
+• Hot Restart: Press 'R' while running
+• Stop app: Press 'q'
+• Use refresh icons in each screen
+• Check README.md for detailed features
+
+✅ VERIFICATION
+───────────────
+App is working if you see:
+✓ Dark sidebar on left
+✓ Gradient stat cards
+✓ 6 navigation items
+✓ Sample rooms in Rooms screen
+
+🆘 NEED HELP?
+─────────────
+1. Read README.md
+2. Check QUICKSTART.md
+3. Visit Flutter documentation
+4. Run: flutter doctor
+
+═══════════════════════════════════════════════════════════════
+Built with ❤️ using Flutter & Material Design 3
+═══════════════════════════════════════════════════════════════
